@@ -1,7 +1,7 @@
 name: 'EWP OUnits'
 type: module
 description: 'Drupal implementation of the EWP Organizational Units API'
-core_version_requirement: ^10.3 || ^11
+core_version_requirement: ^10.6 || ^11.3
 package: 'EWP'
 dependencies:
   - entity_reference_validators:entity_reference_validators
